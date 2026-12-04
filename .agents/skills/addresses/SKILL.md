@@ -5,7 +5,7 @@ description: Smart contract address for well known protocols on Monad. The addre
 
 **CRITICAL**
 
-⚠️ Always verify addresses using the explorer before interacting with smart contracts. Never hallucinate a smart contract address, wrong addresses can lead to loss of funds. 
+Warning: Always verify addresses using the explorer before interacting with smart contracts. Never hallucinate a smart contract address, wrong addresses can lead to loss of funds. 
 
 | Network | Explorer |
 |---|---|
@@ -155,4 +155,4 @@ Addresses in token list repo are organized by token names in folders, there is a
 
 **CRITICAL**
 
-⚠️ After looking at all the available options above, if you are still not able to find the address ask the user for it but do not at all hallucinate an address and do not provide mainnet address when a testnet address was asked for.
+Warning: After looking at all the available options above, if you are still not able to find the address ask the user for it but do not at all hallucinate an address and do not provide mainnet address when a testnet address was asked for.
